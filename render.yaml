@@ -1,0 +1,10 @@
+services:
+  - type: tcp
+    name: n58-tcp-server
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    envVars:
+      - key: PORT
+        value: 5000
